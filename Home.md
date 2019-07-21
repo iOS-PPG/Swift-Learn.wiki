@@ -23,4 +23,4 @@
 - [Subscripts](https://github.com/iOS-PPG/Swift/wiki/Subscripts)
 
 ## Other
-- [Swift Documentation](https://github.com/iOS-PPG/Swift/wiki/Swift Documentation)
+- [Swift Documentation](https://github.com/iOS-PPG/Swift/wiki/Swift-Documentation)
