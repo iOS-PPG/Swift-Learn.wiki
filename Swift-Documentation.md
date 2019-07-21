@@ -8,7 +8,7 @@
 	- 有序列表[3] : 1.  1)  (1)
 - 头部可以在前面添加 # 或者在后面加 = OR - 
 - 图片 和 链接
-	-  ![Alt text](d)
+	- \![Alt text](d)
 	- <http://example.com>
 
 ```swift
@@ -72,10 +72,10 @@ var area: CGFloat { get }
 		
    计算取决于该实例的形状。如果是三角形, `area` 将相当于:
 		
-   ```
+   \```
    let height = triangle.calculateHeight()
    let area = triangle.base * height / 2
-   ```
+   \```
 */
 var area: CGFloat { get }
 ```
