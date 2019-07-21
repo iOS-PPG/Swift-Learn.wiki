@@ -21,3 +21,6 @@
 - [Protocols](https://github.com/iOS-PPG/Swift/wiki/Protocols)
 - [Structures and Classes](https://github.com/iOS-PPG/Swift/wiki/Structures-and-Classes)
 - [Subscripts](https://github.com/iOS-PPG/Swift/wiki/Subscripts)
+
+## Other
+- [Swift Documentation](https://github.com/iOS-PPG/Swift/wiki/Swift Documentation)
