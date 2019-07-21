@@ -1,4 +1,3 @@
-# Swift Documentation
 ## Basic Markup
 - 段落间用空行分隔
 - 标记名称[方式数量]
